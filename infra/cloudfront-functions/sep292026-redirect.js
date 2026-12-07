@@ -12,6 +12,10 @@ function handler(event) {
 	var OCT31_URL = "https://meet.google.com/xrk-gbjv-gfh";
 	var NOV28_URL = "https://meet.google.com/eno-iera-dfe";
 	var SEGURAWS_NOV19_URL = "https://streamyard.com/watch/FHJnr4f2j72g";
+	// Dec 17 2026 ember build night (meetings listing, not the SA Pro series).
+	var EMBER_DEC17_URL = "https://meet.google.com/dok-ondc-cxa";
+	// Dec 26 2026 open-weights session (meetings listing).
+	var OPEN_WEIGHTS_DEC26_URL = "https://meet.google.com/ypa-atft-gaf";
 	// SA Pro workshop series (Tue Jan 12 - Feb 16, 2027). Same slugs as
 	// clouddelnorte.org/join/<slug>/ and the meetUrl values in src/pages/workshops/data.ts.
 	var SA_PRO = {
@@ -38,6 +42,13 @@ function handler(event) {
 		uri === "/nov2/"
 	) {
 		target = NOV28_URL;
+	} else if (uri === "/ember-dec-17-2026" || uri === "/ember-dec-17-2026/") {
+		target = EMBER_DEC17_URL;
+	} else if (
+		uri === "/open-weights-dec-26-2026" ||
+		uri === "/open-weights-dec-26-2026/"
+	) {
+		target = OPEN_WEIGHTS_DEC26_URL;
 	} else if (
 		typeof SA_PRO[slug] === "string" &&
 		slug.indexOf("sa-pro-") === 0
